@@ -1,6 +1,6 @@
 {
   "name": "@useblu/utils",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "private": false,
   "license": "MIT",
   "main": "lib/index.js",
@@ -58,6 +58,9 @@
   ],
   "publishConfig": {
     "access": "public"
+  },
+  "resolutions": {
+    "@types/node": "25.9.12"
   },
   "sideEffects": false
 }
